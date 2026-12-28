@@ -1,0 +1,21 @@
+{
+  "first_name": "Your",
+  "last_name": "Name",
+  "email": "you@example.com",
+  "phone_country": "India",
+  "phone": "0000000000",
+  "city": "Bengaluru",
+  "linkedin": "https://www.linkedin.com/in/your-profile/",
+  "github": "",
+  "resume_path": "resume.pdf",
+  "school": "Your University (Degree, Year)",
+  "graduation": "May/June/July 2024",
+  "notice_period": "15 days",
+  "start_availability": "Within 60 days",
+  "needs_sponsorship": true,
+  "us_person": false,
+  "open_to_relocation": true,
+  "office_ok": true,
+  "salary": {"Netherlands": "EUR 80,000", "United Kingdom": "GBP 75,000", "Canada": "CAD 115,000", "default": "EUR 75,000"},
+  "learning_sources": "Describe what you actually read or follow."
+}

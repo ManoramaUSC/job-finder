@@ -1,0 +1,242 @@
+[
+ {
+  "name": "CircuitHub",
+  "ats": "ashby",
+  "slug": "circuithub",
+  "sponsors": "UK/US"
+ },
+ {
+  "name": "Planet",
+  "ats": "greenhouse",
+  "slug": "planetlabs",
+  "sponsors": "DE"
+ },
+ {
+  "name": "SumUp",
+  "ats": "greenhouse",
+  "slug": "sumup",
+  "sponsors": "DE/UK"
+ },
+ {
+  "name": "N26",
+  "ats": "greenhouse",
+  "slug": "n26",
+  "sponsors": "DE"
+ },
+ {
+  "name": "GetYourGuide",
+  "ats": "greenhouse",
+  "slug": "getyourguide",
+  "sponsors": "DE"
+ },
+ {
+  "name": "Contentful",
+  "ats": "greenhouse",
+  "slug": "contentful",
+  "sponsors": "DE"
+ },
+ {
+  "name": "Celonis",
+  "ats": "greenhouse",
+  "slug": "celonis",
+  "sponsors": "DE/NL"
+ },
+ {
+  "name": "HelloFresh",
+  "ats": "greenhouse",
+  "slug": "hellofresh",
+  "sponsors": "DE"
+ },
+ {
+  "name": "Taktile",
+  "ats": "ashby",
+  "slug": "taktile",
+  "sponsors": "DE"
+ },
+ {
+  "name": "Personio",
+  "ats": "greenhouse",
+  "slug": "personio",
+  "sponsors": "DE"
+ },
+ {
+  "name": "Trade Republic",
+  "ats": "greenhouse",
+  "slug": "traderepublicbank",
+  "sponsors": "DE"
+ },
+ {
+  "name": "Delivery Hero",
+  "ats": "greenhouse",
+  "slug": "deliveryhero",
+  "sponsors": "DE"
+ },
+ {
+  "name": "Zalando",
+  "ats": "greenhouse",
+  "slug": "zalando",
+  "sponsors": "DE"
+ },
+ {
+  "name": "Adyen",
+  "ats": "greenhouse",
+  "slug": "adyen",
+  "sponsors": "NL"
+ },
+ {
+  "name": "Mollie",
+  "ats": "greenhouse",
+  "slug": "mollie",
+  "sponsors": "NL"
+ },
+ {
+  "name": "Miro",
+  "ats": "greenhouse",
+  "slug": "realtimeboardglobal",
+  "sponsors": "NL"
+ },
+ {
+  "name": "Elastic",
+  "ats": "greenhouse",
+  "slug": "elastic",
+  "sponsors": ""
+ },
+ {
+  "name": "MongoDB",
+  "ats": "greenhouse",
+  "slug": "mongodb",
+  "sponsors": "IE"
+ },
+ {
+  "name": "Datadog",
+  "ats": "greenhouse",
+  "slug": "datadog",
+  "sponsors": "IE/FR"
+ },
+ {
+  "name": "Stripe",
+  "ats": "greenhouse",
+  "slug": "stripe",
+  "sponsors": "IE/UK"
+ },
+ {
+  "name": "Intercom",
+  "ats": "greenhouse",
+  "slug": "intercom",
+  "sponsors": "IE/UK"
+ },
+ {
+  "name": "Cloudflare",
+  "ats": "greenhouse",
+  "slug": "cloudflare",
+  "sponsors": "UK/PT"
+ },
+ {
+  "name": "Databricks",
+  "ats": "greenhouse",
+  "slug": "databricks",
+  "sponsors": "NL/UK"
+ },
+ {
+  "name": "GitLab",
+  "ats": "greenhouse",
+  "slug": "gitlab",
+  "sponsors": "remote"
+ },
+ {
+  "name": "Monzo",
+  "ats": "greenhouse",
+  "slug": "monzo",
+  "sponsors": "UK"
+ },
+ {
+  "name": "Wise",
+  "ats": "greenhouse",
+  "slug": "wise",
+  "sponsors": "UK/EE"
+ },
+ {
+  "name": "Revolut",
+  "ats": "lever",
+  "slug": "revolut",
+  "sponsors": "UK/PL/ES"
+ },
+ {
+  "name": "Spotify",
+  "ats": "lever",
+  "slug": "spotify",
+  "sponsors": "SE/UK"
+ },
+ {
+  "name": "Bolt",
+  "ats": "greenhouse",
+  "slug": "boltv2",
+  "sponsors": "EE"
+ },
+ {
+  "name": "Doctolib",
+  "ats": "greenhouse",
+  "slug": "doctolib",
+  "sponsors": "FR/DE"
+ },
+ {
+  "name": "Qonto",
+  "ats": "lever",
+  "slug": "qonto",
+  "sponsors": "FR"
+ },
+ {
+  "name": "n8n",
+  "ats": "ashby",
+  "slug": "n8n",
+  "sponsors": "DE"
+ },
+ {
+  "name": "Cohere",
+  "ats": "ashby",
+  "slug": "cohere",
+  "sponsors": "CA/UK"
+ },
+ {
+  "name": "Faire",
+  "ats": "greenhouse",
+  "slug": "faire",
+  "sponsors": "CA"
+ },
+ {
+  "name": "Wealthsimple",
+  "ats": "lever",
+  "slug": "wealthsimple",
+  "sponsors": "CA"
+ },
+ {
+  "name": "Clio",
+  "ats": "lever",
+  "slug": "clio",
+  "sponsors": "CA"
+ },
+ {
+  "name": "1Password",
+  "ats": "ashby",
+  "slug": "1password",
+  "sponsors": "CA"
+ },
+ {
+  "name": "Shopify",
+  "ats": "ashby",
+  "slug": "shopify",
+  "sponsors": "CA"
+ },
+ {
+  "name": "Ada",
+  "ats": "greenhouse",
+  "slug": "ada",
+  "sponsors": "CA"
+ },
+ {
+  "name": "Anthropic",
+  "ats": "greenhouse",
+  "slug": "anthropic",
+  "sponsors": "UK/IE"
+ }
+]
