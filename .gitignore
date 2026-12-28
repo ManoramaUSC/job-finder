@@ -1,0 +1,6 @@
+# personal data stays on your laptop
+profile.json
+applied.csv
+*.pdf
+state/browser/
+__pycache__/
