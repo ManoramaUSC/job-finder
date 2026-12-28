@@ -1,0 +1,35 @@
+name: Daily job search
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # every day 02:17 UTC = 07:47 in India
+  workflow_dispatch: {}     # "Run workflow" button for a manual run
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Find jobs
+        run: python3 job_finder.py
+      - name: Save results
+        run: |
+          git config user.name "job-finder-bot"
+          git config user.email "job-finder-bot@users.noreply.github.com"
+          git add jobs.md jobs.csv new_jobs.md state/seen.json
+          git diff --cached --quiet || git commit -m "Job shortlist $(date -u +%F)"
+          git push
+      - name: Open an issue with today's new roles (GitHub emails you)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! grep -q "No new matching roles" new_jobs.md; then
+            gh issue create --title "New roles $(date -u +%F)" --body-file new_jobs.md
+          fi
