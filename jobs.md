@@ -1,6 +1,6 @@
-# Job shortlist, 2026-12-28
+# Job shortlist, 2026-12-29
 
-79 roles from 40 companies (79 new today). Visa = yes means the posting mentions sponsorship or relocation.
+79 roles from 40 companies (0 new today). Visa = yes means the posting mentions sponsorship or relocation.
 
 | Fit | Visa | Company | Title | Location | Posted | Why | Link |
 |---|---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@
 | 0 | yes | Anthropic | Applied AI Engineer, Enterprise | Paris, France | 2026-12-10 | llm; asks 6+ yrs | [open](https://job-boards.greenhouse.io/anthropic/jobs/5390754008) |
 | 100 | unclear | HelloFresh | Senior Data Platform Engineer, Intelligent Platforms | Warszawa, Masovian Voivodeship, Poland | 2026-12-17 | java, python, mongodb, postgresql, dynamodb, aws | [open](https://job-boards.greenhouse.io/hellofresh/jobs/8366501) |
 | 90 | unclear | Elastic | Senior Software Engineer - Streams - Observability | Greece; Poland; Portugal; Spain | 2026-12-08 | java, ruby, elasticsearch, postgres, mysql, docker | [open](https://job-boards.greenhouse.io/elastic/jobs/8229992) |
-| 88 | unclear | SumUp | Senior Backend Engineer (Golang) - Business Account | Vilnius, Lithuania | 2026-12-11 | java, kotlin, postgresql, aws, docker, kafka; asks 3+ yrs | [open](https://job-boards.greenhouse.io/sumup/jobs/8785374002) |
+| 88 | unclear | SumUp | Senior Backend Engineer (Golang) - Business Account | Berlin, Germany | 2026-12-11 | java, kotlin, postgresql, aws, docker, kafka; asks 3+ yrs | [open](https://job-boards.greenhouse.io/sumup/jobs/8966820002) |
 | 84 | unclear | MongoDB | Software Engineer 3, Atlas Growth | Dublin, Ireland | 2026-12-23 | typescript, javascript, java, c++, react, mongodb; asks 3+ yrs | [open](https://job-boards.greenhouse.io/mongodb/jobs/8487669) |
 | 84 | unclear | MongoDB | Software Engineer 2 | Dublin | 2026-12-22 | javascript, java, python, ruby, c++, node | [open](https://job-boards.greenhouse.io/mongodb/jobs/7613695) |
 | 82 | unclear | GitLab | Backend Engineer, Source Code: Repository Services (Ruby) | Remote, Canada | 2026-12-22 | ruby, postgresql, docker, api, caching, observability | [open](https://job-boards.greenhouse.io/gitlab/jobs/8922427002) |
@@ -26,7 +26,7 @@
 | 78 | unclear | Elastic | Software Engineer II - AI Observability | Greece | 2026-12-16 | typescript, node, node.js, react, elasticsearch, observability | [open](https://job-boards.greenhouse.io/elastic/jobs/8446123) |
 | 78 | unclear | Faire | Senior Software Engineer - Product Security | Toronto, ON | 2026-11-30 | typescript, java, python, kotlin, mysql, dynamodb | [open](https://job-boards.greenhouse.io/faire/jobs/8899843002) |
 | 76 | unclear | GitLab | Intermediate Backend Engineer | Remote, Poland | 2026-12-23 | ruby, postgresql, docker, api, observability, on-call | [open](https://job-boards.greenhouse.io/gitlab/jobs/8955478002) |
-| 76 | unclear | Elastic | Backend Software Engineer - Response Ops (Application Experience) | Portugal | 2026-12-18 | typescript, javascript, elasticsearch, docker, api, observability; asks 2+ yrs | [open](https://job-boards.greenhouse.io/elastic/jobs/8501880) |
+| 76 | unclear | Elastic | Backend Software Engineer - Response Ops (Application Experience) | Greece | 2026-12-18 | typescript, javascript, elasticsearch, docker, api, observability; asks 2+ yrs | [open](https://job-boards.greenhouse.io/elastic/jobs/8501881) |
 | 76 | unclear | Intercom | Senior Product Engineer | Dublin, Ireland | 2026-12-11 | javascript, python, ruby, aws, distributed systems, machine learning; asks 2+ yrs | [open](https://job-boards.greenhouse.io/intercom/jobs/6096533) |
 | 76 | unclear | SumUp | Backend Engineer - Cards | Berlin, Germany | 2026-12-09 | java, kotlin, distributed systems, api, observability, on-call; asks 3+ yrs | [open](https://job-boards.greenhouse.io/sumup/jobs/8583444002) |
 | 72 | unclear | Cohere | Senior Software Engineer, North Foundation | Berlin; Germany (remote) | 2026-12-24 | typescript, python, react, postgres, api, observability | [open](https://jobs.ashbyhq.com/cohere/6986213a-a2c4-4fc4-9679-6c444d37dce3) |
@@ -54,7 +54,7 @@
 | 58 | unclear | HelloFresh | Senior Data Product Engineer | Warszawa, Masovian Voivodeship, Poland | 2026-12-11 | python, aws, personalization | [open](https://job-boards.greenhouse.io/hellofresh/jobs/8379341) |
 | 58 | unclear | Databricks | Software Engineer - Backend | Belgrade, Serbia | 2026-12-04 | java, c++, distributed systems; asks 2+ yrs | [open](https://job-boards.greenhouse.io/databricks/jobs/8012650002) |
 | 57 | unclear | Datadog | Senior AI Research Engineer - LLM Training & Inference Infrastructure | Paris, France | 2026-12-17 | python, c++, distributed systems, observability, on-call, machine learning | [open](https://job-boards.greenhouse.io/datadog/jobs/8364908) |
-| 56 | unclear | Planet | Software Engineer | Berlin, Germany | 2026-12-18 | java, python, postgres, aws, docker, observability; asks 4+ yrs | [open](https://job-boards.greenhouse.io/planetlabs/jobs/8190766) |
+| 56 | unclear | Planet | Software Engineer | Haarlem, Netherlands | 2026-12-18 | java, python, postgres, aws, docker, observability; asks 4+ yrs | [open](https://job-boards.greenhouse.io/planetlabs/jobs/8233192) |
 | 54 | unclear | Planet | Senior Software Engineer | Graz, Austria | 2026-12-18 | java, python, elasticsearch, postgresql, aws, docker; asks 6+ yrs | [open](https://job-boards.greenhouse.io/planetlabs/jobs/8346050) |
 | 54 | unclear | Stripe | Software Engineer, Metronome Infrastructure | Toronto, Vancouver, Canada-Remote | 2026-12-15 | java, c++, distributed systems, observability; asks 2+ yrs | [open](https://job-boards.greenhouse.io/stripe/jobs/8231439) |
 | 54 | unclear | Celonis | Senior Software Engineer - Engine Orchestration | Munich, Germany | 2026-12-08 | java, spring boot, python, c++, postgres, microservices; asks 5+ yrs | [open](https://job-boards.greenhouse.io/celonis/jobs/8000343003) |
