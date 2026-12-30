@@ -1,3 +1,3 @@
-# New roles, 2026-12-29
+# New roles, 2026-12-30
 
 No new matching roles today.
