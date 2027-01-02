@@ -1,4 +1,4 @@
-# Job shortlist, 2027-01-01
+# Job shortlist, 2027-01-02
 
 77 roles from 40 companies (0 new today). Visa = yes means the posting mentions sponsorship or relocation.
 
@@ -14,7 +14,7 @@
 | 0 | yes | Anthropic | Applied AI Engineer, Enterprise | Paris, France | 2026-12-10 | llm; asks 6+ yrs | [open](https://job-boards.greenhouse.io/anthropic/jobs/5390754008) |
 | 100 | unclear | HelloFresh | Senior Data Platform Engineer, Intelligent Platforms | Warszawa, Masovian Voivodeship, Poland | 2026-12-17 | java, python, mongodb, postgresql, dynamodb, aws | [open](https://job-boards.greenhouse.io/hellofresh/jobs/8366501) |
 | 90 | unclear | Elastic | Senior Software Engineer - Streams - Observability | Greece; Poland; Portugal; Spain | 2026-12-08 | java, ruby, elasticsearch, postgres, mysql, docker | [open](https://job-boards.greenhouse.io/elastic/jobs/8229992) |
-| 88 | unclear | SumUp | Senior Backend Engineer (Golang) - Business Account | Berlin, Germany | 2026-12-11 | java, kotlin, postgresql, aws, docker, kafka; asks 3+ yrs | [open](https://job-boards.greenhouse.io/sumup/jobs/8966820002) |
+| 88 | unclear | SumUp | Senior Backend Engineer (Golang) - Business Account | Vilnius, Lithuania | 2026-12-11 | java, kotlin, postgresql, aws, docker, kafka; asks 3+ yrs | [open](https://job-boards.greenhouse.io/sumup/jobs/8785374002) |
 | 84 | unclear | MongoDB | Software Engineer 3, Atlas Growth | Dublin, Ireland | 2026-12-23 | typescript, javascript, java, c++, react, mongodb; asks 3+ yrs | [open](https://job-boards.greenhouse.io/mongodb/jobs/8487669) |
 | 84 | unclear | MongoDB | Software Engineer 2 | Dublin | 2026-12-22 | javascript, java, python, ruby, c++, node | [open](https://job-boards.greenhouse.io/mongodb/jobs/7613695) |
 | 82 | unclear | GitLab | Backend Engineer, Source Code: Repository Services (Ruby) | Remote, Canada | 2026-12-22 | ruby, postgresql, docker, api, caching, observability | [open](https://job-boards.greenhouse.io/gitlab/jobs/8922427002) |
